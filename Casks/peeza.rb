@@ -1,8 +1,8 @@
 # Written by peeza's Mac release (apps/desktop/mac/homebrew/tap.sh in the app's repository) —
 # edits here are overwritten by the next release.
 cask "peeza" do
-  version "26.12.13"
-  sha256 "36e0879cc8348d017c2a1f4cd1440a3de4199abaf3ff2eeafcaaaa7c031802e4"
+  version "26.12.14"
+  sha256 "473b2b709ae84e695ab5a2d1750de4742032d520ad6885c7690645a8c74c75fb"
 
   url "https://github.com/ercwilcom/public/releases/download/mac-v#{version}/peeza-#{version}.dmg"
   name "peeza"
